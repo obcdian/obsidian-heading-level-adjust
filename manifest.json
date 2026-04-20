@@ -1,0 +1,10 @@
+{
+  "id": "heading-level-adjust",
+  "name": "Heading Level Adjust",
+  "version": "1.0.0",
+  "minAppVersion": "1.1.15",
+  "description": "Adjust Markdown heading levels and clean up dividers/empty lines in selected text or the entire document.",
+  "author": "Shaw Woody",
+  "authorUrl": "https://github.com/obcdian/",
+  "isDesktopOnly": false
+}

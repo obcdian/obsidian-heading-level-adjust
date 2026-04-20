@@ -1,0 +1,41 @@
+# Node modules
+node_modules/
+
+# Build output
+dist/
+out/
+lib/
+
+# TypeScript
+*.tsbuildinfo
+
+# Package lock (可选上传)
+# package-lock.json
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor / IDE
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# Environment variables
+.env*
+.env.local
+.env.production
+.env.development
+
+# Obsidian
+.obsidian/
+*.md~   # Markdown 临时备份
+
+# Optional: build tools
+esbuild.config.mjs
